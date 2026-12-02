@@ -1,4 +1,161 @@
 {
   "name": "Isaac’s Payloads",
-  "payloads": []
+  "payloads": [
+    {
+      "id": "kraken-mount",
+      "name": "Kraken Mount",
+      "category": "Storage",
+      "filename": "kraken-mount.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.4.3/kraken-mount.elf",
+      "version": "v0.4.3",
+      "last_update": "2026-11-29",
+      "checksum": "36cd0ce5c1e1be00ffaa78593dd3d073d86fa1ccbddc713ed95c36dd9587339a",
+      "author": "quer3q",
+      "source": "https://github.com/quer3q/kraken-mount"
+    },
+    {
+      "id": "pbs-payload",
+      "name": "PBS Broadcast Stream",
+      "category": "Streaming",
+      "filename": "PBS-Payload-0.4.0-beta.11-ps5.elf",
+      "url": "https://github.com/seregonwar/PBS-Payload/releases/download/v0.4.0-beta.11/PBS-Payload-0.4.0-beta.11-ps5.elf",
+      "version": "v0.4.0-beta.11",
+      "last_update": "2026-11-29",
+      "checksum": "3986700ed0f2f93c126f06966ba0c128b685026a0ca58cc7018484d73ded8bbd",
+      "author": "seregonwar",
+      "source": "https://github.com/seregonwar/PBS-Payload"
+    },
+    {
+      "id": "garlic-worker",
+      "name": "Garlic Worker (PS5)",
+      "category": "Saves",
+      "filename": "garlic-worker-ps5.elf",
+      "url": "https://github.com/earthonion/garlic-worker/releases/download/v1.7.2/garlic-worker-ps5.elf",
+      "version": "v1.7.2",
+      "last_update": "2026-12-01",
+      "checksum": "c46ca845a03822c5c587b5fc0bc013587931d739d8c11bd9db0faf883a7c9381",
+      "author": "earthonion",
+      "source": "https://github.com/earthonion/garlic-worker"
+    },
+    {
+      "id": "ps5sx2-helper-no-data-mount",
+      "name": "PS5SX2 Helper (No Data Mount)",
+      "category": "Emulation",
+      "filename": "PS5SXHelper-no-data-mount.elf",
+      "url": "https://github.com/Swordpdf/PS5SX2/releases/download/vk-285-355/PS5SXHelper-no-data-mount.elf",
+      "version": "vk-285-355",
+      "last_update": "2026-11-29",
+      "checksum": "294e3c5380b46a4475276a7d7177ba1bd051265a2ade411d4b2964fbbf55f8bb",
+      "author": "Swordpdf",
+      "source": "https://github.com/Swordpdf/PS5SX2"
+    },
+    {
+      "id": "prospero-mgr",
+      "name": "Prospero Manager",
+      "category": "Utilities",
+      "filename": "ProsperoMgr.elf",
+      "url": "https://github.com/notmaj0r/ProsperoMgr/releases/download/v1.2.1/ProsperoMgr.elf",
+      "version": "v1.2.1",
+      "last_update": "2026-11-15",
+      "checksum": "f9240e53ac5f035b36fb6eca2845dd49827eddfb133d1bbb2810b1a025db9c5b",
+      "author": "notmaj0r",
+      "source": "https://github.com/notmaj0r/ProsperoMgr"
+    },
+    {
+      "id": "presence5",
+      "name": "Presence5",
+      "category": "Utilities",
+      "filename": "presence.elf",
+      "url": "https://github.com/AmineWallah/presence5/releases/download/v0.3.1-beta/presence.elf",
+      "version": "v0.3.1-beta",
+      "last_update": "2026-11-29",
+      "checksum": "dfe143b4d101725530e35e3b975e817853be6076094db7e5e66abb5024cc6013",
+      "author": "AmineWallah",
+      "source": "https://github.com/AmineWallah/presence5"
+    },
+    {
+      "id": "orbit-store",
+      "name": "Orbit Store",
+      "category": "Utilities",
+      "filename": "orbit_store.elf",
+      "url": "https://github.com/saawant12/orbit-store-ps5/releases/download/v1.9.7/orbit_store.elf",
+      "version": "v1.9.7",
+      "last_update": "2026-11-23",
+      "checksum": "4e62fd3f7ab9f81686b22d0f641048ea8a044206fa6a00dc1c87ad7a2ad97f99",
+      "author": "saawant12",
+      "source": "https://github.com/saawant12/orbit-store-ps5"
+    },
+    {
+      "id": "ps5-library",
+      "name": "PS5 Library",
+      "category": "Utilities",
+      "filename": "ps5-library.elf",
+      "url": "https://github.com/deox1111/ps5-library/releases/download/v0.7.39/ps5-library.elf",
+      "version": "v0.7.39",
+      "last_update": "2026-10-25",
+      "checksum": "d3e5b913833941cf36392e3ad056aca788edda093bce9be0b60be105d549e5ad",
+      "author": "deox1111",
+      "source": "https://github.com/deox1111/ps5-library"
+    },
+    {
+      "id": "ps5-bar-tool-dump-all",
+      "name": "PS5 BAR Tool (Dump All)",
+      "category": "Backups",
+      "filename": "ps5-bar-tool_dump_all.elf",
+      "url": "https://github.com/c0w-ar/ps5-bar-tool/releases/download/v0.4/ps5-bar-tool_dump_all.elf",
+      "version": "v0.4",
+      "last_update": "2026-10-01",
+      "checksum": "c85a14c7305ab696fccc4e09ce8e8aca92d3f213bc8bebf9eadee16a70f37319",
+      "author": "c0w-ar",
+      "source": "https://github.com/c0w-ar/ps5-bar-tool"
+    },
+    {
+      "id": "wfm-7zip-helper",
+      "name": "WFM 7-Zip Helper",
+      "category": "Storage",
+      "filename": "wfm-7zip-helper-v26.04-0.elf",
+      "url": "https://github.com/owendswang/wfm-7zip-helper/releases/download/v26.04-0/wfm-7zip-helper-v26.04-0.elf",
+      "version": "v26.04-0",
+      "last_update": "2026-10-22",
+      "checksum": "6acc2972d358dfc92b5ac66cf8cb9ca8613c096bde56ce790077a6831fb17825",
+      "author": "owendswang",
+      "source": "https://github.com/owendswang/wfm-7zip-helper"
+    },
+    {
+      "id": "poords4",
+      "name": "PoorDS4",
+      "category": "Controllers",
+      "filename": "PoorDS4.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4.elf",
+      "version": "v0.2.0",
+      "last_update": "2026-10-21",
+      "checksum": "c5f257ca2bf2f95949d09f95dd6feb3353b2ad37e24c972d09fccc3beb11301c",
+      "author": "ItsBlurf",
+      "source": "https://github.com/ItsBlurf/PoorDS4"
+    },
+    {
+      "id": "poords4-status",
+      "name": "PoorDS4 Status",
+      "category": "Controllers",
+      "filename": "PoorDS4-status.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4-status.elf",
+      "version": "v0.2.0",
+      "last_update": "2026-10-21",
+      "checksum": "100a21631a86a1fed456d822bb923012252575adf9cb0ca8e5346ccdacb38da5",
+      "author": "ItsBlurf",
+      "source": "https://github.com/ItsBlurf/PoorDS4"
+    },
+    {
+      "id": "poords4-stop",
+      "name": "PoorDS4 Stop",
+      "category": "Controllers",
+      "filename": "PoorDS4-stop.elf",
+      "url": "https://github.com/ItsBlurf/PoorDS4/releases/download/v0.2.0/PoorDS4-stop.elf",
+      "version": "v0.2.0",
+      "last_update": "2026-10-21",
+      "checksum": "fab1ad04daf8346e5952c115f3a08621598d29e222ff80e328a14e73a0f968c8",
+      "author": "ItsBlurf",
+      "source": "https://github.com/ItsBlurf/PoorDS4"
+    }
+  ]
 }
