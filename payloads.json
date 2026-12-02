@@ -169,6 +169,22 @@
       "author": "X-F1REBALL-X",
       "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5",
       "description": "Routes PS5 game and system audio to Bluetooth headphones."
+    },
+    {
+      "id": "poords4-playden",
+      "name": "PoorDS4 (Playden)",
+      "filename": "PoorDS4playden.elf",
+      "category": "Controllers",
+      "url": "https://raw.githubusercontent.com/isaacm0880/personal-payload-manager-repo/main/payloads/PoorDS4playden.elf",
+      "checksum": "38e889499c7d4eb39c23269d9d080fe67137d3aebfd0a9de97fe88c9602f97"
+    },
+    {
+      "id": "padd",
+      "name": "padd",
+      "filename": "padd.elf",
+      "category": "Controllers",
+      "url": "https://raw.githubusercontent.com/isaacm0880/personal-payload-manager-repo/main/payloads/padd.elf",
+      "checksum": "1b336d9a318327691b3a3e2e281a4d09b5bf5cf091ec776cdc584da26a48dda6"
     }
   ]
 }
