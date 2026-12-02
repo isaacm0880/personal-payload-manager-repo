@@ -156,6 +156,19 @@
       "checksum": "fab1ad04daf8346e5952c115f3a08621598d29e222ff80e328a14e73a0f968c8",
       "author": "ItsBlurf",
       "source": "https://github.com/ItsBlurf/PoorDS4"
+    },
+    {
+      "id": "hearbridge",
+      "name": "HearBridge",
+      "category": "Audio",
+      "filename": "HearBridge-1.4.3.elf",
+      "url": "https://github.com/X-F1REBALL-X/HearBridge-PS5/releases/download/v1.4.3/HearBridge-1.4.3.elf",
+      "version": "v1.4.3",
+      "last_update": "2026-11-19",
+      "checksum": "cc3ed39ee208ab76d0da2b3e99596a7037474f6d7238f98452c23130bdc7f379",
+      "author": "X-F1REBALL-X",
+      "source": "https://github.com/X-F1REBALL-X/HearBridge-PS5",
+      "description": "Routes PS5 game and system audio to Bluetooth headphones."
     }
   ]
 }
